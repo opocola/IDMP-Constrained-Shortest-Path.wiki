@@ -33,7 +33,8 @@ and languages; Write baselines for CP, SAT, MIP, (classic algorithms);
 
 ### Notes:
 
-- **Next supervisor meeting Wednesday!**
+- **Next supervisor meeting Wednesday! 11:00
+
 
 ### Task List:
 
@@ -66,8 +67,8 @@ Find or generate instances; (Investigate what constraints make a problem NP-Hard
 
 #### Meetings:
 
-- **Supervisor -** Wednesday ??:??
-  - building 28
+- **Supervisor -** Wednesday 11:00
+  - 28 Building Van Mourik Broekmanweg 6, 5.W950 Kerckhoffs
 
 # Week 6 (29.05-02.06)
 
