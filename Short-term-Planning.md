@@ -48,7 +48,7 @@ and languages; Write baselines for CP, SAT, MIP, (classic algorithms);
   - [ ] Maybe: Non overlapping paths (Octav)
 - [ ] SAT: (Nevana & Jop)
 
-  - [ ] Simple resourceconstrained Path
+  - [x] Simple resource constrained Path
   - [ ] Node constrained shortest path
   - [ ] Task constrained
   - [ ] Maybe Full Resource constrained paths (as explained by Jeroen)
