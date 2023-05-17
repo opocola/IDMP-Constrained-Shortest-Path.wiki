@@ -90,6 +90,10 @@
 * Think about/start on instance generation (Jeroen)
 
 
+![drawings](https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/09176193-ec95-4504-b321-a38af7da1972)
+![octav_notes_1](https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/75707850-7ced-4bdd-8c58-1c78c91ae78d)
+![octav_notes_2](https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/6f612e6d-d486-45e6-9a2d-92ff654a03eb)
+
 
 
 
