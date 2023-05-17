@@ -3,7 +3,97 @@
 ## Supervisor Meetings
 
 ### 2023-05-17 11:00
-#### Agenda
+#### Answers from supervisor:
+
+* His Github username?
+  * Konstantin will make a profile and send a link
+* Is there a format or example report for the final report?
+  * Konstantin did not know of one but the [BrightSpace](https://brightspace.tudelft.nl/d2l/lms/dropbox/user/folder_submit_files.d2l?db=104611&grpid=531673&isprv=0&bp=0&ou=499321) assignment contains a `.tex` file.
+* Is there some easy to use standard for instance layout files?
+  * [GraphML](http://graphml.graphdrawing.org/) instances might work
+* Lola might have specific questions concerning the Gecode solver.
+  * Making CP models in MiniZinc was fine, no need to put them into C++.
+    * But not for SAT and MIP
+* How to do minimization and maximization, in PySat?
+  * see: [Sat notes](#SAT-notes:)
+
+#### 
+
+#### Notes:
+
+##### General Notes:
+
+* Use linux or BSD for C++ development
+  * At least for development
+* Minizinc has Syntax similar to C structs 
+* Next meeting: **Wednesday 24th 9:00**
+  * Also decide new time slot for following meetings
+* Add citations in paper draft.
+  * Also share with Konstantin
+    
+
+##### Full Resource constrained path:
+
+* Official term **time window shortest path**.
+* Have resource called time
+* accumulate after each edge
+* TODO insert foto
+* Chapter shortest path: Collumn generation book
+  * Some other chapter but in the book
+
+##### Non overlapping CSP:
+
+* Not really a truly shortest path problem.
+* De Una mentions it as an experiment and mentions some other paths, which we could read.
+* Thing to do if there is we have time to spare.
+  * sort of out of scope, since it is not really a CSP instance.
+
+##### Gecode:
+
+* MiniZinc route might be more feasible than C++ with Gecode
+  * We need to make sure that the compiled output of MiniZinc is what we expect(i.e. no weird constraints).
+    * Use breakpoints, debug mode, etc to verify that it is how we expect it.
+  * Global constraint should be added to MiniZinc, then we can implement a propegator for these constraints inside Gecode. 
+
+##### SAT:
+
+* Look for MAXSat solver:
+
+  * We might be able to use the one defined in the [PYSAT examples documentation](https://pysathq.github.io/docs/html/api/examples/fm.html)
+
+* We should use Dimacs format and pass that to a MAXSat solver.
+
+  * Set up WCNF encode also if soft or hard and it's penalty.
+
+    * Hard clause: satisfy all hard clauses
+
+
+    * Soft Clause: Satisfy as many as possible but failure 
+      * Add soft clause for each edge and add to solver.
+        * So penalty for adding soft clause is edge length.
+
+##### Graph representation:
+
+* [GraphML](http://graphml.graphdrawing.org/) 
+* Still not really clear how to present the constraints.
+* For every model should there be some pre-porccessing such that the graph can be injected into the model.
+
+
+
+#### Tasks for next meetings
+
+* Meet at **Saturday: 11:00 online**
+
+* finish models
+* Make input instances injectable 
+* Read propegator Gecode manual (Everyone, not that important for Jeroen)
+* Think about/start on instance generation (Jeroen)
+
+
+
+
+
+
 
 ## Team Meetings
 
@@ -62,3 +152,8 @@
 
 * Jeroen might be able to start working on bench mark creator.
   * Not really a task for tomorrow though.
+
+
+
+
+
