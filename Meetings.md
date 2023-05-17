@@ -78,7 +78,16 @@
 * Still not really clear how to present the constraints.
 * For every model should there be some pre-porccessing such that the graph can be injected into the model.
 
+#### Images from meeting
 
+
+<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/09176193-ec95-4504-b321-a38af7da1972" alt="drawings" width=30%>
+<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/75707850-7ced-4bdd-8c58-1c78c91ae78d" alt="octav_notes_1" width=30%>
+<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/6f612e6d-d486-45e6-9a2d-92ff654a03eb" alt="octave_notes_2" width=30%>
+
+left: drawing from meeting room.<br>
+middle: Octav's drawing for layout of instance file.<br>
+right: Octav's second drawing for layout of instance file<br>
 
 #### Tasks for next meetings
 
@@ -88,12 +97,6 @@
 * Make input instances injectable 
 * Read propegator Gecode manual (Everyone, not that important for Jeroen)
 * Think about/start on instance generation (Jeroen)
-
-
-<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/09176193-ec95-4504-b321-a38af7da1972" alt="drawings" width=30%>
-<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/75707850-7ced-4bdd-8c58-1c78c91ae78d" alt="octav_notes_1" width=30%>
-<img src="https://github.com/tudyoctav/IDMP-Constrained-Shortest-Path/assets/59020232/6f612e6d-d486-45e6-9a2d-92ff654a03eb" alt="octave_notes_2" width=30%>
-
 
 
 ## Team Meetings
