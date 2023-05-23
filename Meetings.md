@@ -2,6 +2,11 @@
 
 ## Supervisor Meetings
 
+### 2023-05-24 09:00
+* ask about sources of real-world graph data
+* ask about clustering [paper](https://pubsonline.informs.org/doi/pdf/10.1287/opre.35.2.254?casa_token=9J_l-h9DXicAAAAA:Tl1PK_xbIcA5hiQ0lGEAY64dbb8Knz60Xyfv-ARQUa9WqiJPeV5OrZZFNRTqLF2VmKWzug48ZQ) which uses another VRP as [source](http://www.numdam.org/item/RO_1976__10_1_55_0.pdf)
+* ask about circuit [paper](https://people.eng.unimelb.edu.au/pstuckey/circuit/explainingcircuit.pdf)
+
 ### 2023-05-17 11:00
 #### Answers from supervisor:
 
