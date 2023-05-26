@@ -7,6 +7,64 @@
 * ask about clustering [paper](https://pubsonline.informs.org/doi/pdf/10.1287/opre.35.2.254?casa_token=9J_l-h9DXicAAAAA:Tl1PK_xbIcA5hiQ0lGEAY64dbb8Knz60Xyfv-ARQUa9WqiJPeV5OrZZFNRTqLF2VmKWzug48ZQ) which uses another VRP as [source](http://www.numdam.org/item/RO_1976__10_1_55_0.pdf)
 * ask about circuit [paper](https://people.eng.unimelb.edu.au/pstuckey/circuit/explainingcircuit.pdf)
 
+#### CP
+
+* Minizinc compiles to FlatZinc
+* Use debug mode in IDE
+* Fire command that invokes gecode from Minizinc
+* Gecode path propegator predates the deUna paper
+
+#### Benchmark Generation
+
+* Split in instance groups
+  * i.e. sparse/ dense graphs
+* Look at MiniZinc documentation Gecode directives
+* Run instances not locally but on cluster
+  * Run on delftBlue
+* 5 minute time-out, probably more sensical
+
+#### SAT
+
+* Might not really be an option for time windows 
+
+* Number of cluases scales with number of paths
+  * Exponential number of clauses
+* Try different solvers
+  * `minisat` is a s simple as possible
+  * `Cadical` might be good
+
+#### New problem: Soft Node Constraint
+
+* Node constraint with allowing skipping with penalty
+* Set of nodes you should visit
+* But you are allowed to skip nodes with a penalty for that node
+
+
+
+#### Some problems are hard to implement
+
+* Focuss on easy problems
+* Investigate capabilities of CP for problems that are hard to implement for not CP solvers.
+  * Additional problem formulations
+
+#### Tasks
+
+- [ ] Instance
+  - [ ] Graph generation
+  - [ ] Constraint generation
+  - [ ] Different difficulty cluases
+  - [ ] Different generation techniques
+    - [ ] topological
+    - [ ] tree based
+    - [ ] clustering
+- [ ] Model for weighted node constraint (with penalty)
+- [ ] Report
+  - [ ] Everyone write their own model
+  - [ ] Write introduction
+
+Next meeting:Friday 16:00
+
+* If Jeroen and Jop don't have a meeting else 17:00
 ### 2023-05-17 11:00
 #### Answers from supervisor:
 
@@ -21,8 +79,6 @@
     * But not for SAT and MIP
 * How to do minimization and maximization, in PySat?
   * see: [Sat notes](#SAT-notes:)
-
-#### 
 
 #### Notes:
 
