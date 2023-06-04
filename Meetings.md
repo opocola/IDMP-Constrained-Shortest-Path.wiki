@@ -2,6 +2,43 @@
 
 ## Supervisor Meetings
 
+### 2023-06-02 16:00
+
+#### Data Generation
+
+* White layout
+* Explode columns to have a rows showing the input variables and data
+
+#### Graph Generation
+
+* Time window
+  * Start from upper bound 
+  * Full Random
+  * No something(????)
+  * Difficult 
+  * Infeasible
+* Konstantin based on cities
+  * `Collect_cities.py`
+    * Take a database of cities
+    * filter it out by conditions
+    * generate graphml with travel time
+    * see `-h`
+  * `subsample.py`
+    * based on graphmls generated
+    * picks city picks 2 nodes with max travel time
+    * see `-h`
+
+#### Tasks
+
+- [ ] Graph generation (Octav)
+- [ ] Converter from graphml to .txt (Nevena)
+- [ ] set up the last lab (Jop)
+- [ ] Report
+  - [ ] Introduction (adapted from proposal)
+  - [ ] related work (adapted from proposal, not )
+  - [ ] Problem definition
+  - [ ] Methodology (adapted from proposal)
+
 ### 2023-05-24 09:00
 * ask about sources of real-world graph data
 * ask about clustering [paper](https://pubsonline.informs.org/doi/pdf/10.1287/opre.35.2.254?casa_token=9J_l-h9DXicAAAAA:Tl1PK_xbIcA5hiQ0lGEAY64dbb8Knz60Xyfv-ARQUa9WqiJPeV5OrZZFNRTqLF2VmKWzug48ZQ) which uses another VRP as [source](http://www.numdam.org/item/RO_1976__10_1_55_0.pdf)
