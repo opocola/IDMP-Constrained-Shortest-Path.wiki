@@ -2,6 +2,50 @@
 
 ## Supervisor Meetings
 
+### 2023-06-09 15:00
+
+#### Report
+
+* Split it even further
+  * Problem: number of nodes
+
+
+
+#### Node constraint
+
+* Find literature for it
+
+
+
+#### Graph generation
+
+* Rethink distribution of task on graph
+
+
+
+#### Sat
+
+* Disregard arrival time
+
+
+
+#### Cp
+
+* Restart strategy for resource makes sense since it helps identifying `expensive` edges
+  * This doesn't help for node
+
+#### Next meeting:
+
+building 28: 16:00 - 17:00
+
+
+#### Task assignment:
+
+- [ ] Problem definition (Lola & Nevena)
+- [ ] Graph generation (Octav)
+- [ ] Experimental setup (Jop)
+- [ ] Related work (Jeroen)
+
 ### 2023-06-02 16:00
 
 #### Data Generation
