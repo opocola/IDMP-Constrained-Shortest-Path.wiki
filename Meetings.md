@@ -39,8 +39,9 @@
 building 28: 16:00 - 17:00
 
 
-#### Task assignment:
+#### Tasks: (should all be done before thuesday morning.
 
+- [ ] Everyone should define their respective technical section
 - [ ] Problem definition (Lola & Nevena)
 - [ ] Graph generation (Octav)
 - [ ] Experimental setup (Jop)
