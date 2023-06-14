@@ -36,7 +36,7 @@
 
 #### Next meeting:
 
-building 28: 16:00 - 17:00
+building 28: Friday 16 - 16:00 - 17:00
 
 
 #### Tasks: (should all be done before thuesday morning.
